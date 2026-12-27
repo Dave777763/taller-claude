@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Claude: del primer prompt al sistema</title>
+<meta name="description" content="Curso práctico en español: 24 lecciones sobre Claude Code, skills, agentes, automatización y contenido con IA.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<header class="top">
+  <button id="menu" aria-label="Abrir índice">☰</button>
+  <a class="marca" href="#inicio">Taller<span>Claude</span></a>
+  <div class="barra" title="Tu avance"><i id="barra"></i></div>
+  <b id="pct">0 %</b>
+  <button id="tema" aria-label="Cambiar tema claro u oscuro">◐</button>
+</header>
+
+<div class="marco">
+  <aside id="lateral">
+    <input id="buscar" type="search" placeholder="Buscar lección…" aria-label="Buscar lección">
+    <nav id="indice"></nav>
+  </aside>
+
+  <main>
+    <section class="portada" id="inicio">
+      <p class="eyebrow">Curso práctico · 6 módulos · 24 lecciones</p>
+      <h1>Deja de chatear con la IA.<br><em>Construye un sistema.</em></h1>
+      <p class="lead">Aprende Claude Code desde cero, convierte tus tareas repetidas en skills y agentes, y produce contenido con IA. Cada lección tiene una explicación corta, un video, un prompt para copiar y un ejercicio.</p>
+      <p><a class="boton" href="#l1" id="seguir">Empezar</a></p>
+      <ul class="datos">
+        <li><b>24</b> videos en español</li>
+        <li><b>24</b> ejercicios</li>
+        <li><b>1</b> proyecto final</li>
+      </ul>
+      <div class="nota"><b>Antes de empezar.</b> Necesitas un plan de pago de Claude (o crédito de API) para usar Claude Code. Algunas herramientas de los módulos 5 y 6 cobran aparte: revisa precios antes de registrarte. Los videos son de sus autores; las interfaces cambian rápido, así que si algo no coincide, manda la documentación oficial.</div>
+    </section>
+
+    <div id="curso"></div>
+
+    <section class="final" id="proyecto">
+      <h2>Proyecto final: tu sistema de contenido</h2>
+      <p>Une lo aprendido en una sola carpeta que trabaje por ti. Está terminado cuando cumple todo esto:</p>
+      <ol>
+        <li>Un <code>CLAUDE.md</code> con tu voz, tu audiencia y tus reglas.</li>
+        <li>Dos skills propias: una que investiga y otra que redacta.</li>
+        <li>Un subagente revisor con permisos de solo lectura.</li>
+        <li>Un hook o regla de permisos que impida publicar o borrar sin tu aprobación.</li>
+        <li>Una tarea programada semanal que deje un borrador para revisar.</li>
+        <li>Una pieza visual (imagen, video o presentación) creada con ese sistema.</li>
+      </ol>
+      <pre>Revisa mi proyecto contra los 6 requisitos del proyecto final. Para cada uno dime si se cumple, con la ruta del archivo que lo demuestra, y qué falta. No cambies nada todavía.</pre>
+    </section>
+
+    <footer>
+      <p>Fuentes oficiales: <a href="https://code.claude.com/docs/es/overview" target="_blank" rel="noopener">Documentación de Claude Code</a> · <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">Model Context Protocol</a></p>
+      <p>Los videos pertenecen a sus creadores y se reproducen desde YouTube. Este curso no está afiliado a ellos ni a Anthropic.</p>
+    </footer>
+  </main>
+</div>
+<script src="curso.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
